@@ -1,0 +1,25 @@
+create database bakkal;
+go
+use bakkal;
+go 
+create table customer(
+customer_id int primary key,
+customer_adi varchar(20),
+customer_adress date,
+customer_surname varchar(40));
+ create table supplier(
+ supplier_id int primary key,
+ supplier_adi varchar(20),
+ supplier_buy varchar(40));
+
+ create table product(
+ product_id int primary key,
+ product_adi varchar(20),
+ product_fiyat int);
+
+
+insert into customer (customer_id,customer_adi,customer_surname)
+ values(3,'ali','yilmaz');
+ insert into customer (customer_id,customer_adi,customer_surname)
+ values(8,'ayse','sonmez');
+
